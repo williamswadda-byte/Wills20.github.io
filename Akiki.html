@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty By Akram</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form input, form select, form textarea {
+    margin: 8px 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+form button {
+    margin-top: 10px;
+}
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff;
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    position: sticky;
+    top: 0;
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    z-index: 1000;
+}
+
+nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+.tagline {
+    color: #b76e79;
+    margin-top: 5px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to right, #fff, #f9f9f9);
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #b76e79;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a85d68;
+}
+
+/* SECTIONS */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* SERVICES */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.service {
+    width: 250px;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f9f9f9;
+    transition: 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-5px);
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 280px;
+    margin: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* ABOUT */
+.about {
+    max-width: 600px;
+    margin: auto;
+}
+
+/* CONTACT */
+.contact p {
+    margin: 10px 0;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>BEAUTY BY AKRAM</h1>
+    <p class="tagline">Elevating Beauty to Art</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Enhancing Your Natural Beauty</h2>
+    <p>Luxury beauty services designed to make you glow with confidence.</p>
+    <a class="btn" href="https://wa.me/256XXXXXXXXX">Book Now</a>
+</section>
+
+<section class="section services" id="services">
+    <h2>Our Services</h2>
+
+    <div class="service">
+        <h3>Bridal Makeup</h3>
+        <p>Elegant, long-lasting bridal glam.</p>
+    </div>
+
+    <div class="service">
+        <h3>Everyday Glam</h3>
+        <p>Soft and natural beauty looks.</p>
+    </div>
+
+    <div class="service">
+        <h3>Lash Installation</h3>
+        <p>Enhance your eyes beautifully.</p>
+    </div>
+
+    <div class="service">
+        <h3>Skincare</h3>
+        <p>Glow starts with healthy skin.</p>
+    </div>
+
+</section>
+
+<section class="section gallery" id="gallery">
+    <h2>Gallery</h2>
+
+    <img src="images/makeup1.jpeg">
+    <img src="images/lashes1.jpg">
+    <img src="images/bridal1.jpg">
+</section>
+
+<section class="section about" id="about">
+    <h2>About Us</h2>
+    <p>
+        Beauty By Akram is dedicated to enhancing natural beauty through
+        skill, passion, and artistry. Every client is treated like a masterpiece.
+    </p>
+</section>
+    <h2>Book Appointment</h2>
+
+    <form name=action="/success.html""booking" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="booking">
+
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+
+        <select name="service" required>
+            <option value="">Select Service</option>
+            <option>Bridal Makeup</option>
+            <option>Everyday Glam</option>
+            <option>Lash Installation</option>
+            <option>Skincare</option>
+        </select>
+
+        <input type="date" name="date" required>
+        <input type="time" name="time" required>
+
+        <textarea name="message" placeholder="Additional details"></textarea>
+
+        <button type="submit" class="btn">Submit Booking</button>
+    </form>
+</section>
+
+<section class="section contact" id="contact">
+    <h2>Contact</h2>
+    <p>📍 Kampala, Uganda</p>
+    <p>📞 +256 701800894</p>
+    <a class="btn" href="https://wa.me/256701800894">Chat on WhatsApp</a>
+</section>
+
+<a href="https://wa.me/256 701800894" class="whatsapp">💬</a>
+
+<footer>
+    <p>© 2026 Beauty By Akram</p>
+</footer>
+
+</body>
+</html>
